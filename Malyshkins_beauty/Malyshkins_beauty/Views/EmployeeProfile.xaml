@@ -1,0 +1,172 @@
+﻿<Page x:Class="Malyshkins_beauty.Views.EmployeeProfile"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Malyshkins_beauty.Views"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d"
+      DataContext="{Binding EmployeeProfileViewModel, 
+                        Source={StaticResource ViewModelLocator}}"
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Catalog">
+
+    <Grid>
+        <Viewbox Stretch="Uniform"
+                         MinWidth="400"
+                         MaxWidth="600">
+            <StackPanel>
+                <Border Margin="5" CornerRadius="5" BorderThickness="2" Cursor="">
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0,0" 
+                                 EndPoint="1,1">
+                            <LinearGradientBrush.GradientStops>
+                                <GradientStopCollection>
+                                    <GradientStop Color="Red"
+                                Offset="0.0" />
+                                    <GradientStop Color="Purple"
+                                Offset="1.0" />
+                                </GradientStopCollection>
+                            </LinearGradientBrush.GradientStops>
+                        </LinearGradientBrush>
+
+                    </Border.BorderBrush>
+                    <StackPanel HorizontalAlignment="Center" 
+                                        VerticalAlignment="Center">
+
+                        <ListView ItemsSource="{Binding Orders}"
+                                              Height="300"
+                                              ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                           
+
+                            <ListView.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <StackPanel Orientation="Vertical"/>
+                                </ItemsPanelTemplate>
+                            </ListView.ItemsPanel>
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Button 
+                                                    Style="{StaticResource ButtonBN}"
+                                                    Width="380"
+                                                    Margin="0"
+                                                    FontSize="20">
+                                        <Grid Margin="10,10,10,10">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <StackPanel>
+                                                <TextBlock Grid.Row="0"
+                                                           TextAlignment="Left" 
+                                                           TextWrapping="Wrap"
+                                                            Text="{Binding IdOrders, StringFormat={}Запись №: {0}}" FontSize="22"/>
+                                                <TextBlock Grid.Row="1"
+                                                           TextAlignment="Left"
+                                                           TextWrapping="Wrap"
+                                                                   Text="{Binding NameClient, Mode=OneWay,StringFormat={}Имя клиента: {0}}"/>
+                                                <TextBlock Grid.Row="2"
+                                                           TextAlignment="Left"
+                                                           TextWrapping="Wrap" 
+                                                           Text="{Binding NumberPhone,StringFormat={}Номер телефона: {0},Converter={StaticResource FormatPhoneNumberConverter}}"/>
+                                                <TextBlock Grid.Row="3"
+                                                           TextAlignment="Left" 
+                                                           TextWrapping="Wrap">
+                                                        <Run Text="{Binding IdEmployeeNavigation.Surname, StringFormat={}Сотрудник: {0}}" />
+                                                        <Run Text="{Binding IdEmployeeNavigation.Name}" />
+                                                </TextBlock>
+                                                <TextBlock Grid.Row="4"
+                                                           TextAlignment="Left"
+                                                           TextWrapping="Wrap" 
+                                                           Text="{Binding DataOrder,StringFormat={}Дата: {0:dd.MM.yyyy}}"/>
+                                                <TextBlock Grid.Row="5"
+                                                           TextAlignment="Left" 
+                                                           TextWrapping="Wrap">
+                                                            <Run Text="{Binding StartTimeOrder, StringFormat={}Длительность: {0:HH:mm} -}" />
+                                                            <Run Text="{Binding FinalTimeOrder,StringFormat={}{0:HH:mm}}" />
+                                                </TextBlock>
+                                                <TextBlock Grid.Row="6"
+                                                           TextAlignment="Left"
+                                                           Text="{Binding Email,StringFormat={}Эл. почта: {0}}"/>
+                                                <TextBlock Grid.Row="7"
+                                                           TextAlignment="Left"
+                                                           TextWrapping="Wrap">
+                                                            <Run Text="{Binding IdStatus, StringFormat={}Статус записи: {0}}" />
+
+                                                </TextBlock>
+
+
+                                            </StackPanel>
+
+                                        </Grid>
+                                    </Button>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </StackPanel>
+                </Border>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+                    
+                    <Button Content="Отмена" 
+                                     Style="{StaticResource ButtonStyle}" 
+                                     FontSize="20" 
+                                     Width="130" 
+                                     Height="40"
+                                    Margin="10,0,0,0"
+                                     Command="{Binding CancelCommand, IsAsync=True}"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Viewbox>
+        <materialDesign:DialogHost Panel.ZIndex="2"
+                                   Grid.RowSpan="2"
+                                   IsOpen="{Binding IsDialogReportEmployeeOpen}"
+                                   Identifier="ReportEmployee" >
+            <materialDesign:DialogHost.DialogContent >
+                <Grid Margin="20" >
+                    <StackPanel Orientation="Vertical" 
+                            HorizontalAlignment="Center" 
+                            VerticalAlignment="Center">
+                        <TextBlock Grid.Row="0"
+                               Text="Формирование отчета по выручке"
+                               Margin="0 0 0 5"
+                               FontSize="15"
+                               HorizontalAlignment="Center"
+                               FontFamily="{StaticResource TNRFont}"/>
+                        <DatePicker Grid.Row="7"
+                                   FontSize="16"
+                                  SelectedDate="{Binding SelectDate,Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                  materialDesign:HintAssist.Hint="Дата"/>
+                        
+                        <StackPanel Orientation="Horizontal" Grid.Row="7" HorizontalAlignment="Center" Margin="0,5,0,0">
+                            <Button 
+                            Content="Создать"
+                            Command="{Binding ReportCommand, IsAsync=True}"
+                            Style="{StaticResource ButtonAccent}"
+                            Width="150"
+                            Height="30"
+                            Margin="0 0 10 0"/>
+                            <Button Grid.Row="4"
+                            Content="Отмена"
+                            Width="50"
+                            Height="30"
+                            Style="{StaticResource ButtonStyle}"
+                            Command="{x:Static materialDesign:DialogHost.CloseDialogCommand}"/>
+                        </StackPanel>
+
+                    </StackPanel>
+
+
+
+
+                </Grid>
+            </materialDesign:DialogHost.DialogContent>
+        </materialDesign:DialogHost>
+    </Grid>
+</Page>

@@ -1,0 +1,216 @@
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.exe
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.deps.json
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.runtimeconfig.json
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.pdb
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.AssemblyReference.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\App.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_MarkupCompile.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.GeneratedMSBuildEditorConfig.editorconfig
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.AssemblyInfoInputs.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.AssemblyInfo.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.CoreCompileInputs.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\refint\Malyshkins_beauty.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.pdb
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.genruntimeconfig.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\ref\Malyshkins_beauty.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\AutoMapper.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\DevExpress.Mvvm.UI.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\DevExpress.Mvvm.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Humanizer.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.barcodes.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.forms.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.io.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.kernel.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.layout.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.pdfa.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.sign.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.styledxmlparser.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.svg.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.commons.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MaterialDesignColors.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MaterialDesignThemes.Wpf.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Logging.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Options.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Mono.TextTemplating.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MySqlConnector.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Newtonsoft.Json.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\BouncyCastle.Crypto.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.Fody.CopyLocal.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.Fody.RuntimeCopyLocal.cache
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.CopyComplete
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_MarkupCompile.lref
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.g.resources
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\MainWindow.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\App.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\MainWindow.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\AdminPanel.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Authorization.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CompleteRecord.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Employee.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Login.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\AdminPanel.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Authorization.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CompleteRecord.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Employee.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Login.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_Content.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\Background.jpg
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\eye.png
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\nails.png
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CatalogServices.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CatalogServices.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\Background.jpg
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\eye.png
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\nails.png
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.exe
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.deps.json
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.runtimeconfig.json
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\AutoMapper.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\DevExpress.Mvvm.UI.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\DevExpress.Mvvm.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Humanizer.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.barcodes.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.forms.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.io.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.kernel.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.layout.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.pdfa.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.sign.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.styledxmlparser.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.svg.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\itext.commons.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MaterialDesignColors.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Mono.TextTemplating.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\MySqlConnector.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Newtonsoft.Json.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\BouncyCastle.Crypto.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\AdminPanel.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Authorization.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Calendar.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Catalog.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CatalogServices.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Category.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CompleteRecord.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\EditClients.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Employee.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Login.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\User.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_Content.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\App.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\AdminPanel.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Authorization.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Calendar.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Catalog.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CatalogServices.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Category.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CompleteRecord.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\EditClients.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Employee.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Login.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\User.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.AssemblyInfoInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.AssemblyInfo.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.Fody.CopyLocal.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.Fody.RuntimeCopyLocal.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.csproj.CopyComplete
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\refint\Malyshkins_beauty.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Malyshkins_beauty.genruntimeconfig.cache
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\ref\Malyshkins_beauty.dll
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Registration.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Registration.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.dll.config
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Malyshkins_beauty.dll.config
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Registration.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Registration.baml
+C:\Users\79991\OneDrive\Рабочий стол\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Order.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Resources\Image\icon_profile.png
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\CommonServiceLocator.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.CodeAnalysis.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\GalaSoft.MvvmLight.Extras.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\GalaSoft.MvvmLight.Platform.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\GalaSoft.MvvmLight.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\System.Windows.Interactivity.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\debian-x64\native\libuv.so
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\fedora-x64\native\libuv.so
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\opensuse-x64\native\libuv.so
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\osx\native\libuv.dylib
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\rhel-x64\native\libuv.so
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\win7-arm\native\libuv.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\win7-x64\native\libuv.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\bin\Debug\net7.0-windows\runtimes\win7-x86\native\libuv.dll
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Profile.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Profile.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CalendarPage.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\CalendarPage.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Record.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\Record.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\EmployeeProfile.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\EmployeeProfile.baml
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\History.g.cs
+D:\Malyshkins_beauty\Malyshkins_beauty\obj\Debug\net7.0-windows\Views\History.baml

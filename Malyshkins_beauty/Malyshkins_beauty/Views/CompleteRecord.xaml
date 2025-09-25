@@ -1,0 +1,55 @@
+﻿<Page x:Class="Malyshkins_beauty.Views.CompleteRecord"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Malyshkins_beauty.Views"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d"
+      DataContext="{Binding CompleteRecordViewModel, 
+                        Source={StaticResource ViewModelLocator}}"
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="CompleteRecord">
+
+    <Grid>
+        
+        <Viewbox Grid.Row="2"
+            Stretch="Uniform"
+                 MinWidth="850"
+                 MaxWidth="800">
+            <StackPanel HorizontalAlignment="Center" 
+                        VerticalAlignment="Center">
+                <TextBlock FontFamily="Open Sans Light" 
+                           TextAlignment="Center" 
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Center" 
+                           FontSize="15"
+                           Width="320"
+                           TextWrapping="Wrap"
+                           >
+                    <Run Text="Запись ожидает подтверждения."/>
+                    <LineBreak />
+                    <Run Text="Для подтверждение записи введите код,"/>
+                    <LineBreak />
+                    <Run Text="отправленный на указанную Вами эл. почту."/>
+                </TextBlock>
+                <TextBox Grid.Row="1"
+                             Width="265"
+                             MaxLength="36"
+                     Foreground="Black"
+                     Text="{Binding Code, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                     Style="{StaticResource pwsTextBox}"
+                     materialDesign:HintAssist.Hint="Код подтверждения"
+                     Margin="0 20 0 0"/>
+                <Button FontFamily="Open Sans Light" 
+                        Width="50" 
+                        Content="ОК" 
+                        FontSize="18"
+                        Height="30" 
+                        Style="{StaticResource ButtonAccent}"
+                        Margin="0,10,0,0"  
+                        Command="{Binding LoginCommand, IsAsync=True}"/>
+            </StackPanel>
+        </Viewbox>
+    </Grid>
+</Page>
